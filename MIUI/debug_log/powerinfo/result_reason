@@ -1,0 +1,9 @@
+---------- kernel abnormal reboot records ----------
+record time_stamp : 2026-07-13 13:18:34
+kernel reboot     : reboot
+record time_stamp : 2026-07-13 13:18:34
+------------------------------------
+record time_stamp : 2026-07-16 16:01:49
+kernel reboot     : reboot
+record time_stamp : 2026-07-16 16:07:05
+------------------------------------
